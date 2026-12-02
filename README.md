@@ -31,7 +31,7 @@ It reads EPUB and TXT books from the SD card. Text is set in anti-aliased Litera
 
 ## Protective case
 
-A reversible 3D printed sleeve: screen-in for travel, flip it screen-out to read with the keys exposed. STLs and print notes are in [`case/`](case/).
+A reversible 3D printed sleeve: screen-in for travel, flip it screen-out to read with the keys exposed. STLs and print notes are in [`3d_print_files/`](3d_print_files/).
 
 ## Controls
 
