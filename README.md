@@ -29,6 +29,10 @@ It reads EPUB and TXT books from the SD card. Text is set in anti-aliased Litera
   - Wi-Fi setup through a captive access point.
 - **Hardened input handling:** malformed or hostile EPUB, ZIP and TXT files, and hostile HTTP requests, are bounded. See *Security notes* and `test/host`.
 
+## Protective case
+
+A reversible 3D printed sleeve: screen-in for travel, flip it screen-out to read with the keys exposed. STLs and print notes are in [`case/`](case/).
+
 ## Controls
 
 The **top key** is A and the **bottom key** is B. Hold means about 0.6 s.
